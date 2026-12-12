@@ -21,7 +21,7 @@ const api = axios.create({
 api.interceptors.request.use(
   (config) => {
     // Add auth token if available
-    const token = localStorage.getItem('token');
+    const token = localStorage.getItem('neuroverse.token');
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
     }
